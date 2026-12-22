@@ -1,23 +1,1440 @@
 {
-  "generatedAt": "2026-12-21T19:47:28.282Z",
+  "generatedAt": "2026-12-22T17:31:07.224Z",
   "season": 2026,
   "seasonType": "regular",
-  "week": 15,
-  "gameCount": 1,
+  "week": 16,
+  "gameCount": 16,
   "source": "ESPN schedule feed with H2H history",
   "games": [
     {
-      "gameId": "401873139",
+      "gameId": "401873140",
       "season": 2026,
       "seasonType": 2,
-      "week": 15,
-      "name": "New England Patriots at Kansas City Chiefs",
-      "shortName": "NE @ KC",
-      "date": "2026-12-22T01:15:00.000Z",
-      "startTime": 1797902100000,
+      "week": 16,
+      "name": "Houston Texans at Philadelphia Eagles",
+      "shortName": "HOU @ PHI",
+      "date": "2026-12-25T01:15:00.000Z",
+      "startTime": 1798161300000,
       "state": "pre",
       "completed": false,
-      "status": "12/21 - 8:15 PM EST",
+      "status": "12/24 - 8:15 PM EST",
+      "period": 0,
+      "clock": "0:00",
+      "neutralSite": false,
+      "conferenceCompetition": false,
+      "attendance": 0,
+      "venue": {
+        "name": "Lincoln Financial Field",
+        "city": "Philadelphia",
+        "state": "PA",
+        "indoor": false,
+        "grass": false
+      },
+      "broadcasts": [
+        "Prime Video"
+      ],
+      "away": {
+        "teamId": "34",
+        "teamName": "Houston Texans",
+        "shortName": "Texans",
+        "abbreviation": "HOU",
+        "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/hou.png",
+        "color": "021018",
+        "alternateColor": "eb0028",
+        "isHome": false,
+        "score": "0",
+        "winner": false,
+        "record": "5-9"
+      },
+      "home": {
+        "teamId": "21",
+        "teamName": "Philadelphia Eagles",
+        "shortName": "Eagles",
+        "abbreviation": "PHI",
+        "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/phi.png",
+        "color": "06424d",
+        "alternateColor": "000000",
+        "isHome": true,
+        "score": "0",
+        "winner": false,
+        "record": "4-10"
+      },
+      "headToHead": {
+        "found": true,
+        "meetingCount": 1,
+        "lastMeeting": {
+          "gameId": "401437819",
+          "date": "2022-11-04T00:15:00.000Z",
+          "startTime": 1667520900000,
+          "season": 2022,
+          "seasonType": 2,
+          "week": 9,
+          "status": "Final",
+          "away": {
+            "teamId": "21",
+            "teamName": "Philadelphia Eagles",
+            "shortName": "Eagles",
+            "abbreviation": "PHI",
+            "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/phi.png",
+            "score": 29
+          },
+          "home": {
+            "teamId": "34",
+            "teamName": "Houston Texans",
+            "shortName": "Texans",
+            "abbreviation": "HOU",
+            "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/hou.png",
+            "score": 17
+          },
+          "winnerTeamId": "21",
+          "winnerTeamName": "Philadelphia Eagles",
+          "loserTeamId": "34",
+          "loserTeamName": "Houston Texans",
+          "tied": false
+        },
+        "games": [
+          {
+            "gameId": "401437819",
+            "date": "2022-11-04T00:15:00.000Z",
+            "season": 2022,
+            "week": 9,
+            "awayTeamId": "21",
+            "awayTeam": "Philadelphia Eagles",
+            "awayAbbreviation": "PHI",
+            "awayLogo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/phi.png",
+            "awayScore": 29,
+            "homeTeamId": "34",
+            "homeTeam": "Houston Texans",
+            "homeAbbreviation": "HOU",
+            "homeLogo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/hou.png",
+            "homeScore": 17,
+            "winnerTeamId": "21",
+            "winnerTeamName": "Philadelphia Eagles",
+            "tied": false
+          }
+        ]
+      }
+    },
+    {
+      "gameId": "401873141",
+      "season": 2026,
+      "seasonType": 2,
+      "week": 16,
+      "name": "Green Bay Packers at Chicago Bears",
+      "shortName": "GB @ CHI",
+      "date": "2026-12-25T18:00:00.000Z",
+      "startTime": 1798221600000,
+      "state": "pre",
+      "completed": false,
+      "status": "12/25 - 1:00 PM EST",
+      "period": 0,
+      "clock": "0:00",
+      "neutralSite": false,
+      "conferenceCompetition": false,
+      "attendance": 0,
+      "venue": {
+        "name": "Soldier Field",
+        "city": "Chicago",
+        "state": "IL",
+        "indoor": false,
+        "grass": false
+      },
+      "broadcasts": [
+        "Netflix"
+      ],
+      "away": {
+        "teamId": "9",
+        "teamName": "Green Bay Packers",
+        "shortName": "Packers",
+        "abbreviation": "GB",
+        "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/gb.png",
+        "color": "204e32",
+        "alternateColor": "ffb612",
+        "isHome": false,
+        "score": "0",
+        "winner": false,
+        "record": "8-6"
+      },
+      "home": {
+        "teamId": "3",
+        "teamName": "Chicago Bears",
+        "shortName": "Bears",
+        "abbreviation": "CHI",
+        "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/chi.png",
+        "color": "0b1c3a",
+        "alternateColor": "e64100",
+        "isHome": true,
+        "score": "0",
+        "winner": false,
+        "record": "11-3"
+      },
+      "headToHead": {
+        "found": true,
+        "meetingCount": 13,
+        "lastMeeting": {
+          "gameId": "401872990",
+          "date": "2026-10-11T17:00:00.000Z",
+          "startTime": 1791738000000,
+          "season": 2026,
+          "seasonType": 2,
+          "week": 5,
+          "status": "Final",
+          "away": {
+            "teamId": "3",
+            "teamName": "Chicago Bears",
+            "shortName": "Bears",
+            "abbreviation": "CHI",
+            "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/chi.png",
+            "score": 7
+          },
+          "home": {
+            "teamId": "9",
+            "teamName": "Green Bay Packers",
+            "shortName": "Packers",
+            "abbreviation": "GB",
+            "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/gb.png",
+            "score": 31
+          },
+          "winnerTeamId": "9",
+          "winnerTeamName": "Green Bay Packers",
+          "loserTeamId": "3",
+          "loserTeamName": "Chicago Bears",
+          "tied": false
+        },
+        "games": [
+          {
+            "gameId": "401872990",
+            "date": "2026-10-11T17:00:00.000Z",
+            "season": 2026,
+            "week": 5,
+            "awayTeamId": "3",
+            "awayTeam": "Chicago Bears",
+            "awayAbbreviation": "CHI",
+            "awayLogo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/chi.png",
+            "awayScore": 7,
+            "homeTeamId": "9",
+            "homeTeam": "Green Bay Packers",
+            "homeAbbreviation": "GB",
+            "homeLogo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/gb.png",
+            "homeScore": 31,
+            "winnerTeamId": "9",
+            "winnerTeamName": "Green Bay Packers",
+            "tied": false
+          }
+        ]
+      }
+    },
+    {
+      "gameId": "401873142",
+      "season": 2026,
+      "seasonType": 2,
+      "week": 16,
+      "name": "Buffalo Bills at Denver Broncos",
+      "shortName": "BUF @ DEN",
+      "date": "2026-12-25T21:30:00.000Z",
+      "startTime": 1798234200000,
+      "state": "pre",
+      "completed": false,
+      "status": "12/25 - 4:30 PM EST",
+      "period": 0,
+      "clock": "0:00",
+      "neutralSite": false,
+      "conferenceCompetition": false,
+      "attendance": 0,
+      "venue": {
+        "name": "Empower Field at Mile High",
+        "city": "Denver",
+        "state": "CO",
+        "indoor": false,
+        "grass": false
+      },
+      "broadcasts": [
+        "Netflix"
+      ],
+      "away": {
+        "teamId": "2",
+        "teamName": "Buffalo Bills",
+        "shortName": "Bills",
+        "abbreviation": "BUF",
+        "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/buf.png",
+        "color": "00338d",
+        "alternateColor": "d50a0a",
+        "isHome": false,
+        "score": "0",
+        "winner": false,
+        "record": "12-2"
+      },
+      "home": {
+        "teamId": "7",
+        "teamName": "Denver Broncos",
+        "shortName": "Broncos",
+        "abbreviation": "DEN",
+        "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/den.png",
+        "color": "0a2343",
+        "alternateColor": "fc4c02",
+        "isHome": true,
+        "score": "0",
+        "winner": false,
+        "record": "11-3"
+      },
+      "headToHead": {
+        "found": true,
+        "meetingCount": 3,
+        "lastMeeting": {
+          "gameId": "401772982",
+          "date": "2026-01-17T21:30:00.000Z",
+          "startTime": 1768685400000,
+          "season": 2025,
+          "seasonType": 3,
+          "week": 2,
+          "status": "Final",
+          "away": {
+            "teamId": "2",
+            "teamName": "Buffalo Bills",
+            "shortName": "Bills",
+            "abbreviation": "BUF",
+            "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/buf.png",
+            "score": 30
+          },
+          "home": {
+            "teamId": "7",
+            "teamName": "Denver Broncos",
+            "shortName": "Broncos",
+            "abbreviation": "DEN",
+            "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/den.png",
+            "score": 33
+          },
+          "winnerTeamId": "7",
+          "winnerTeamName": "Denver Broncos",
+          "loserTeamId": "2",
+          "loserTeamName": "Buffalo Bills",
+          "tied": false
+        },
+        "games": [
+          {
+            "gameId": "401772982",
+            "date": "2026-01-17T21:30:00.000Z",
+            "season": 2025,
+            "week": 2,
+            "awayTeamId": "2",
+            "awayTeam": "Buffalo Bills",
+            "awayAbbreviation": "BUF",
+            "awayLogo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/buf.png",
+            "awayScore": 30,
+            "homeTeamId": "7",
+            "homeTeam": "Denver Broncos",
+            "homeAbbreviation": "DEN",
+            "homeLogo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/den.png",
+            "homeScore": 33,
+            "winnerTeamId": "7",
+            "winnerTeamName": "Denver Broncos",
+            "tied": false
+          }
+        ]
+      }
+    },
+    {
+      "gameId": "401873143",
+      "season": 2026,
+      "seasonType": 2,
+      "week": 16,
+      "name": "Los Angeles Rams at Seattle Seahawks",
+      "shortName": "LAR @ SEA",
+      "date": "2026-12-26T01:15:00.000Z",
+      "startTime": 1798247700000,
+      "state": "pre",
+      "completed": false,
+      "status": "12/25 - 8:15 PM EST",
+      "period": 0,
+      "clock": "0:00",
+      "neutralSite": false,
+      "conferenceCompetition": false,
+      "attendance": 0,
+      "venue": {
+        "name": "Lumen Field",
+        "city": "Seattle",
+        "state": "WA",
+        "indoor": false,
+        "grass": false
+      },
+      "broadcasts": [
+        "Fox"
+      ],
+      "away": {
+        "teamId": "14",
+        "teamName": "Los Angeles Rams",
+        "shortName": "Rams",
+        "abbreviation": "LAR",
+        "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/lar.png",
+        "color": "003594",
+        "alternateColor": "ffd100",
+        "isHome": false,
+        "score": "0",
+        "winner": false,
+        "record": "8-6"
+      },
+      "home": {
+        "teamId": "26",
+        "teamName": "Seattle Seahawks",
+        "shortName": "Seahawks",
+        "abbreviation": "SEA",
+        "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/sea.png",
+        "color": "002a5c",
+        "alternateColor": "69be28",
+        "isHome": true,
+        "score": "0",
+        "winner": false,
+        "record": "9-5"
+      },
+      "headToHead": {
+        "found": true,
+        "meetingCount": 12,
+        "lastMeeting": {
+          "gameId": "401772987",
+          "date": "2026-01-25T23:30:00.000Z",
+          "startTime": 1769383800000,
+          "season": 2025,
+          "seasonType": 3,
+          "week": 3,
+          "status": "Final",
+          "away": {
+            "teamId": "14",
+            "teamName": "Los Angeles Rams",
+            "shortName": "Rams",
+            "abbreviation": "LAR",
+            "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/lar.png",
+            "score": 27
+          },
+          "home": {
+            "teamId": "26",
+            "teamName": "Seattle Seahawks",
+            "shortName": "Seahawks",
+            "abbreviation": "SEA",
+            "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/sea.png",
+            "score": 31
+          },
+          "winnerTeamId": "26",
+          "winnerTeamName": "Seattle Seahawks",
+          "loserTeamId": "14",
+          "loserTeamName": "Los Angeles Rams",
+          "tied": false
+        },
+        "games": [
+          {
+            "gameId": "401772987",
+            "date": "2026-01-25T23:30:00.000Z",
+            "season": 2025,
+            "week": 3,
+            "awayTeamId": "14",
+            "awayTeam": "Los Angeles Rams",
+            "awayAbbreviation": "LAR",
+            "awayLogo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/lar.png",
+            "awayScore": 27,
+            "homeTeamId": "26",
+            "homeTeam": "Seattle Seahawks",
+            "homeAbbreviation": "SEA",
+            "homeLogo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/sea.png",
+            "homeScore": 31,
+            "winnerTeamId": "26",
+            "winnerTeamName": "Seattle Seahawks",
+            "tied": false
+          }
+        ]
+      }
+    },
+    {
+      "gameId": "401873145",
+      "season": 2026,
+      "seasonType": 2,
+      "week": 16,
+      "name": "Cincinnati Bengals at Indianapolis Colts",
+      "shortName": "CIN @ IND",
+      "date": "2026-12-26T21:30:00.000Z",
+      "startTime": 1798320600000,
+      "state": "pre",
+      "completed": false,
+      "status": "12/26 - 4:30 PM EST",
+      "period": 0,
+      "clock": "0:00",
+      "neutralSite": false,
+      "conferenceCompetition": false,
+      "attendance": 0,
+      "venue": {
+        "name": "Lucas Oil Stadium",
+        "city": "Indianapolis",
+        "state": "IN",
+        "indoor": true,
+        "grass": false
+      },
+      "broadcasts": [
+        "NFL Net"
+      ],
+      "away": {
+        "teamId": "4",
+        "teamName": "Cincinnati Bengals",
+        "shortName": "Bengals",
+        "abbreviation": "CIN",
+        "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/cin.png",
+        "color": "fb4f14",
+        "alternateColor": "000000",
+        "isHome": false,
+        "score": "0",
+        "winner": false,
+        "record": "9-5"
+      },
+      "home": {
+        "teamId": "11",
+        "teamName": "Indianapolis Colts",
+        "shortName": "Colts",
+        "abbreviation": "IND",
+        "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/ind.png",
+        "color": "003b75",
+        "alternateColor": "ffffff",
+        "isHome": true,
+        "score": "0",
+        "winner": false,
+        "record": "4-10"
+      },
+      "headToHead": {
+        "found": true,
+        "meetingCount": 1,
+        "lastMeeting": {
+          "gameId": "401547580",
+          "date": "2023-12-10T18:00:00.000Z",
+          "startTime": 1702231200000,
+          "season": 2023,
+          "seasonType": 2,
+          "week": 14,
+          "status": "Final",
+          "away": {
+            "teamId": "11",
+            "teamName": "Indianapolis Colts",
+            "shortName": "Colts",
+            "abbreviation": "IND",
+            "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/ind.png",
+            "score": 14
+          },
+          "home": {
+            "teamId": "4",
+            "teamName": "Cincinnati Bengals",
+            "shortName": "Bengals",
+            "abbreviation": "CIN",
+            "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/cin.png",
+            "score": 34
+          },
+          "winnerTeamId": "4",
+          "winnerTeamName": "Cincinnati Bengals",
+          "loserTeamId": "11",
+          "loserTeamName": "Indianapolis Colts",
+          "tied": false
+        },
+        "games": [
+          {
+            "gameId": "401547580",
+            "date": "2023-12-10T18:00:00.000Z",
+            "season": 2023,
+            "week": 14,
+            "awayTeamId": "11",
+            "awayTeam": "Indianapolis Colts",
+            "awayAbbreviation": "IND",
+            "awayLogo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/ind.png",
+            "awayScore": 14,
+            "homeTeamId": "4",
+            "homeTeam": "Cincinnati Bengals",
+            "homeAbbreviation": "CIN",
+            "homeLogo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/cin.png",
+            "homeScore": 34,
+            "winnerTeamId": "4",
+            "winnerTeamName": "Cincinnati Bengals",
+            "tied": false
+          }
+        ]
+      }
+    },
+    {
+      "gameId": "401873147",
+      "season": 2026,
+      "seasonType": 2,
+      "week": 16,
+      "name": "Washington Commanders at Minnesota Vikings",
+      "shortName": "WSH @ MIN",
+      "date": "2026-12-27T01:00:00.000Z",
+      "startTime": 1798333200000,
+      "state": "pre",
+      "completed": false,
+      "status": "12/26 - 8:00 PM EST",
+      "period": 0,
+      "clock": "0:00",
+      "neutralSite": false,
+      "conferenceCompetition": false,
+      "attendance": 0,
+      "venue": {
+        "name": "U.S. Bank Stadium",
+        "city": "Minneapolis",
+        "state": "MN",
+        "indoor": true,
+        "grass": false
+      },
+      "broadcasts": [
+        "NFL Net"
+      ],
+      "away": {
+        "teamId": "28",
+        "teamName": "Washington Commanders",
+        "shortName": "Commanders",
+        "abbreviation": "WSH",
+        "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/wsh.png",
+        "color": "5a1414",
+        "alternateColor": "ffb612",
+        "isHome": false,
+        "score": "0",
+        "winner": false,
+        "record": "6-7-1"
+      },
+      "home": {
+        "teamId": "16",
+        "teamName": "Minnesota Vikings",
+        "shortName": "Vikings",
+        "abbreviation": "MIN",
+        "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/min.png",
+        "color": "4f2683",
+        "alternateColor": "ffc62f",
+        "isHome": true,
+        "score": "0",
+        "winner": false,
+        "record": "10-4"
+      },
+      "headToHead": {
+        "found": true,
+        "meetingCount": 2,
+        "lastMeeting": {
+          "gameId": "401772899",
+          "date": "2025-12-07T18:00:00.000Z",
+          "startTime": 1765130400000,
+          "season": 2025,
+          "seasonType": 2,
+          "week": 14,
+          "status": "Final",
+          "away": {
+            "teamId": "28",
+            "teamName": "Washington Commanders",
+            "shortName": "Commanders",
+            "abbreviation": "WSH",
+            "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/wsh.png",
+            "score": 0
+          },
+          "home": {
+            "teamId": "16",
+            "teamName": "Minnesota Vikings",
+            "shortName": "Vikings",
+            "abbreviation": "MIN",
+            "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/min.png",
+            "score": 31
+          },
+          "winnerTeamId": "16",
+          "winnerTeamName": "Minnesota Vikings",
+          "loserTeamId": "28",
+          "loserTeamName": "Washington Commanders",
+          "tied": false
+        },
+        "games": [
+          {
+            "gameId": "401772899",
+            "date": "2025-12-07T18:00:00.000Z",
+            "season": 2025,
+            "week": 14,
+            "awayTeamId": "28",
+            "awayTeam": "Washington Commanders",
+            "awayAbbreviation": "WSH",
+            "awayLogo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/wsh.png",
+            "awayScore": 0,
+            "homeTeamId": "16",
+            "homeTeam": "Minnesota Vikings",
+            "homeAbbreviation": "MIN",
+            "homeLogo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/min.png",
+            "homeScore": 31,
+            "winnerTeamId": "16",
+            "winnerTeamName": "Minnesota Vikings",
+            "tied": false
+          }
+        ]
+      }
+    },
+    {
+      "gameId": "401873146",
+      "season": 2026,
+      "seasonType": 2,
+      "week": 16,
+      "name": "Tampa Bay Buccaneers at Atlanta Falcons",
+      "shortName": "TB @ ATL",
+      "date": "2026-12-27T18:00:00.000Z",
+      "startTime": 1798394400000,
+      "state": "pre",
+      "completed": false,
+      "status": "12/27 - 1:00 PM EST",
+      "period": 0,
+      "clock": "0:00",
+      "neutralSite": false,
+      "conferenceCompetition": false,
+      "attendance": 0,
+      "venue": {
+        "name": "Mercedes-Benz Stadium",
+        "city": "Atlanta",
+        "state": "GA",
+        "indoor": true,
+        "grass": false
+      },
+      "broadcasts": [
+        "CBS"
+      ],
+      "away": {
+        "teamId": "27",
+        "teamName": "Tampa Bay Buccaneers",
+        "shortName": "Buccaneers",
+        "abbreviation": "TB",
+        "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/tb.png",
+        "color": "bd1c36",
+        "alternateColor": "3e3a35",
+        "isHome": false,
+        "score": "0",
+        "winner": false,
+        "record": "5-9"
+      },
+      "home": {
+        "teamId": "1",
+        "teamName": "Atlanta Falcons",
+        "shortName": "Falcons",
+        "abbreviation": "ATL",
+        "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/atl.png",
+        "color": "a71930",
+        "alternateColor": "000000",
+        "isHome": true,
+        "score": "0",
+        "winner": false,
+        "record": "4-10"
+      },
+      "headToHead": {
+        "found": true,
+        "meetingCount": 12,
+        "lastMeeting": {
+          "gameId": "401873025",
+          "date": "2026-11-01T18:00:00.000Z",
+          "startTime": 1793556000000,
+          "season": 2026,
+          "seasonType": 2,
+          "week": 8,
+          "status": "Final",
+          "away": {
+            "teamId": "1",
+            "teamName": "Atlanta Falcons",
+            "shortName": "Falcons",
+            "abbreviation": "ATL",
+            "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/atl.png",
+            "score": 0
+          },
+          "home": {
+            "teamId": "27",
+            "teamName": "Tampa Bay Buccaneers",
+            "shortName": "Buccaneers",
+            "abbreviation": "TB",
+            "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/tb.png",
+            "score": 16
+          },
+          "winnerTeamId": "27",
+          "winnerTeamName": "Tampa Bay Buccaneers",
+          "loserTeamId": "1",
+          "loserTeamName": "Atlanta Falcons",
+          "tied": false
+        },
+        "games": [
+          {
+            "gameId": "401873025",
+            "date": "2026-11-01T18:00:00.000Z",
+            "season": 2026,
+            "week": 8,
+            "awayTeamId": "1",
+            "awayTeam": "Atlanta Falcons",
+            "awayAbbreviation": "ATL",
+            "awayLogo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/atl.png",
+            "awayScore": 0,
+            "homeTeamId": "27",
+            "homeTeam": "Tampa Bay Buccaneers",
+            "homeAbbreviation": "TB",
+            "homeLogo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/tb.png",
+            "homeScore": 16,
+            "winnerTeamId": "27",
+            "winnerTeamName": "Tampa Bay Buccaneers",
+            "tied": false
+          }
+        ]
+      }
+    },
+    {
+      "gameId": "401873150",
+      "season": 2026,
+      "seasonType": 2,
+      "week": 16,
+      "name": "Los Angeles Chargers at Miami Dolphins",
+      "shortName": "LAC @ MIA",
+      "date": "2026-12-27T18:00:00.000Z",
+      "startTime": 1798394400000,
+      "state": "pre",
+      "completed": false,
+      "status": "12/27 - 1:00 PM EST",
+      "period": 0,
+      "clock": "0:00",
+      "neutralSite": false,
+      "conferenceCompetition": false,
+      "attendance": 0,
+      "venue": {
+        "name": "Hard Rock Stadium",
+        "city": "Miami Gardens",
+        "state": "FL",
+        "indoor": false,
+        "grass": false
+      },
+      "broadcasts": [
+        "Fox"
+      ],
+      "away": {
+        "teamId": "24",
+        "teamName": "Los Angeles Chargers",
+        "shortName": "Chargers",
+        "abbreviation": "LAC",
+        "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/lac.png",
+        "color": "0080c6",
+        "alternateColor": "ffc20e",
+        "isHome": false,
+        "score": "0",
+        "winner": false,
+        "record": "2-12"
+      },
+      "home": {
+        "teamId": "15",
+        "teamName": "Miami Dolphins",
+        "shortName": "Dolphins",
+        "abbreviation": "MIA",
+        "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/mia.png",
+        "color": "008e97",
+        "alternateColor": "fc4c02",
+        "isHome": true,
+        "score": "0",
+        "winner": false,
+        "record": "1-13"
+      },
+      "headToHead": {
+        "found": true,
+        "meetingCount": 3,
+        "lastMeeting": {
+          "gameId": "401772750",
+          "date": "2025-10-12T17:00:00.000Z",
+          "startTime": 1760288400000,
+          "season": 2025,
+          "seasonType": 2,
+          "week": 6,
+          "status": "Final",
+          "away": {
+            "teamId": "24",
+            "teamName": "Los Angeles Chargers",
+            "shortName": "Chargers",
+            "abbreviation": "LAC",
+            "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/lac.png",
+            "score": 29
+          },
+          "home": {
+            "teamId": "15",
+            "teamName": "Miami Dolphins",
+            "shortName": "Dolphins",
+            "abbreviation": "MIA",
+            "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/mia.png",
+            "score": 27
+          },
+          "winnerTeamId": "24",
+          "winnerTeamName": "Los Angeles Chargers",
+          "loserTeamId": "15",
+          "loserTeamName": "Miami Dolphins",
+          "tied": false
+        },
+        "games": [
+          {
+            "gameId": "401772750",
+            "date": "2025-10-12T17:00:00.000Z",
+            "season": 2025,
+            "week": 6,
+            "awayTeamId": "24",
+            "awayTeam": "Los Angeles Chargers",
+            "awayAbbreviation": "LAC",
+            "awayLogo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/lac.png",
+            "awayScore": 29,
+            "homeTeamId": "15",
+            "homeTeam": "Miami Dolphins",
+            "homeAbbreviation": "MIA",
+            "homeLogo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/mia.png",
+            "homeScore": 27,
+            "winnerTeamId": "24",
+            "winnerTeamName": "Los Angeles Chargers",
+            "tied": false
+          }
+        ]
+      }
+    },
+    {
+      "gameId": "401873148",
+      "season": 2026,
+      "seasonType": 2,
+      "week": 16,
+      "name": "Arizona Cardinals at New Orleans Saints",
+      "shortName": "ARI @ NO",
+      "date": "2026-12-27T18:00:00.000Z",
+      "startTime": 1798394400000,
+      "state": "pre",
+      "completed": false,
+      "status": "12/27 - 1:00 PM EST",
+      "period": 0,
+      "clock": "0:00",
+      "neutralSite": false,
+      "conferenceCompetition": false,
+      "attendance": 0,
+      "venue": {
+        "name": "Caesars Superdome",
+        "city": "New Orleans",
+        "state": "LA",
+        "indoor": true,
+        "grass": false
+      },
+      "broadcasts": [
+        "Fox"
+      ],
+      "away": {
+        "teamId": "22",
+        "teamName": "Arizona Cardinals",
+        "shortName": "Cardinals",
+        "abbreviation": "ARI",
+        "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/ari.png",
+        "color": "a40227",
+        "alternateColor": "ffffff",
+        "isHome": false,
+        "score": "0",
+        "winner": false,
+        "record": "4-10"
+      },
+      "home": {
+        "teamId": "18",
+        "teamName": "New Orleans Saints",
+        "shortName": "Saints",
+        "abbreviation": "NO",
+        "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/no.png",
+        "color": "d3bc8d",
+        "alternateColor": "000000",
+        "isHome": true,
+        "score": "0",
+        "winner": false,
+        "record": "4-10"
+      },
+      "headToHead": {
+        "found": true,
+        "meetingCount": 2,
+        "lastMeeting": {
+          "gameId": "401772718",
+          "date": "2025-09-07T17:00:00.000Z",
+          "startTime": 1757264400000,
+          "season": 2025,
+          "seasonType": 2,
+          "week": 1,
+          "status": "Final",
+          "away": {
+            "teamId": "22",
+            "teamName": "Arizona Cardinals",
+            "shortName": "Cardinals",
+            "abbreviation": "ARI",
+            "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/ari.png",
+            "score": 20
+          },
+          "home": {
+            "teamId": "18",
+            "teamName": "New Orleans Saints",
+            "shortName": "Saints",
+            "abbreviation": "NO",
+            "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/no.png",
+            "score": 13
+          },
+          "winnerTeamId": "22",
+          "winnerTeamName": "Arizona Cardinals",
+          "loserTeamId": "18",
+          "loserTeamName": "New Orleans Saints",
+          "tied": false
+        },
+        "games": [
+          {
+            "gameId": "401772718",
+            "date": "2025-09-07T17:00:00.000Z",
+            "season": 2025,
+            "week": 1,
+            "awayTeamId": "22",
+            "awayTeam": "Arizona Cardinals",
+            "awayAbbreviation": "ARI",
+            "awayLogo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/ari.png",
+            "awayScore": 20,
+            "homeTeamId": "18",
+            "homeTeam": "New Orleans Saints",
+            "homeAbbreviation": "NO",
+            "homeLogo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/no.png",
+            "homeScore": 13,
+            "winnerTeamId": "22",
+            "winnerTeamName": "Arizona Cardinals",
+            "tied": false
+          }
+        ]
+      }
+    },
+    {
+      "gameId": "401873151",
+      "season": 2026,
+      "seasonType": 2,
+      "week": 16,
+      "name": "New England Patriots at New York Jets",
+      "shortName": "NE @ NYJ",
+      "date": "2026-12-27T18:00:00.000Z",
+      "startTime": 1798394400000,
+      "state": "pre",
+      "completed": false,
+      "status": "12/27 - 1:00 PM EST",
+      "period": 0,
+      "clock": "0:00",
+      "neutralSite": false,
+      "conferenceCompetition": false,
+      "attendance": 0,
+      "venue": {
+        "name": "MetLife Stadium",
+        "city": "East Rutherford",
+        "state": "NJ",
+        "indoor": false,
+        "grass": false
+      },
+      "broadcasts": [
+        "CBS"
+      ],
+      "away": {
+        "teamId": "17",
+        "teamName": "New England Patriots",
+        "shortName": "Patriots",
+        "abbreviation": "NE",
+        "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/ne.png",
+        "color": "002a5c",
+        "alternateColor": "c60c30",
+        "isHome": false,
+        "score": "0",
+        "winner": false,
+        "record": "8-6"
+      },
+      "home": {
+        "teamId": "20",
+        "teamName": "New York Jets",
+        "shortName": "Jets",
+        "abbreviation": "NYJ",
+        "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/nyj.png",
+        "color": "115740",
+        "alternateColor": "ffffff",
+        "isHome": true,
+        "score": "0",
+        "winner": false,
+        "record": "5-9"
+      },
+      "headToHead": {
+        "found": true,
+        "meetingCount": 12,
+        "lastMeeting": {
+          "gameId": "401873001",
+          "date": "2026-10-18T17:00:00.000Z",
+          "startTime": 1792342800000,
+          "season": 2026,
+          "seasonType": 2,
+          "week": 6,
+          "status": "Final",
+          "away": {
+            "teamId": "20",
+            "teamName": "New York Jets",
+            "shortName": "Jets",
+            "abbreviation": "NYJ",
+            "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/nyj.png",
+            "score": 19
+          },
+          "home": {
+            "teamId": "17",
+            "teamName": "New England Patriots",
+            "shortName": "Patriots",
+            "abbreviation": "NE",
+            "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/ne.png",
+            "score": 26
+          },
+          "winnerTeamId": "17",
+          "winnerTeamName": "New England Patriots",
+          "loserTeamId": "20",
+          "loserTeamName": "New York Jets",
+          "tied": false
+        },
+        "games": [
+          {
+            "gameId": "401873001",
+            "date": "2026-10-18T17:00:00.000Z",
+            "season": 2026,
+            "week": 6,
+            "awayTeamId": "20",
+            "awayTeam": "New York Jets",
+            "awayAbbreviation": "NYJ",
+            "awayLogo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/nyj.png",
+            "awayScore": 19,
+            "homeTeamId": "17",
+            "homeTeam": "New England Patriots",
+            "homeAbbreviation": "NE",
+            "homeLogo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/ne.png",
+            "homeScore": 26,
+            "winnerTeamId": "17",
+            "winnerTeamName": "New England Patriots",
+            "tied": false
+          }
+        ]
+      }
+    },
+    {
+      "gameId": "401873144",
+      "season": 2026,
+      "seasonType": 2,
+      "week": 16,
+      "name": "Carolina Panthers at Pittsburgh Steelers",
+      "shortName": "CAR @ PIT",
+      "date": "2026-12-27T18:00:00.000Z",
+      "startTime": 1798394400000,
+      "state": "pre",
+      "completed": false,
+      "status": "12/27 - 1:00 PM EST",
+      "period": 0,
+      "clock": "0:00",
+      "neutralSite": false,
+      "conferenceCompetition": false,
+      "attendance": 0,
+      "venue": {
+        "name": "Acrisure Stadium",
+        "city": "Pittsburgh",
+        "state": "PA",
+        "indoor": false,
+        "grass": false
+      },
+      "broadcasts": [
+        "Fox"
+      ],
+      "away": {
+        "teamId": "29",
+        "teamName": "Carolina Panthers",
+        "shortName": "Panthers",
+        "abbreviation": "CAR",
+        "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/car.png",
+        "color": "0085ca",
+        "alternateColor": "000000",
+        "isHome": false,
+        "score": "0",
+        "winner": false,
+        "record": "8-6"
+      },
+      "home": {
+        "teamId": "23",
+        "teamName": "Pittsburgh Steelers",
+        "shortName": "Steelers",
+        "abbreviation": "PIT",
+        "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/pit.png",
+        "color": "000000",
+        "alternateColor": "ffb612",
+        "isHome": true,
+        "score": "0",
+        "winner": false,
+        "record": "8-5-1"
+      },
+      "headToHead": {
+        "found": true,
+        "meetingCount": 1,
+        "lastMeeting": {
+          "gameId": "401437907",
+          "date": "2022-12-18T18:00:00.000Z",
+          "startTime": 1671386400000,
+          "season": 2022,
+          "seasonType": 2,
+          "week": 15,
+          "status": "Final",
+          "away": {
+            "teamId": "23",
+            "teamName": "Pittsburgh Steelers",
+            "shortName": "Steelers",
+            "abbreviation": "PIT",
+            "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/pit.png",
+            "score": 24
+          },
+          "home": {
+            "teamId": "29",
+            "teamName": "Carolina Panthers",
+            "shortName": "Panthers",
+            "abbreviation": "CAR",
+            "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/car.png",
+            "score": 16
+          },
+          "winnerTeamId": "23",
+          "winnerTeamName": "Pittsburgh Steelers",
+          "loserTeamId": "29",
+          "loserTeamName": "Carolina Panthers",
+          "tied": false
+        },
+        "games": [
+          {
+            "gameId": "401437907",
+            "date": "2022-12-18T18:00:00.000Z",
+            "season": 2022,
+            "week": 15,
+            "awayTeamId": "23",
+            "awayTeam": "Pittsburgh Steelers",
+            "awayAbbreviation": "PIT",
+            "awayLogo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/pit.png",
+            "awayScore": 24,
+            "homeTeamId": "29",
+            "homeTeam": "Carolina Panthers",
+            "homeAbbreviation": "CAR",
+            "homeLogo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/car.png",
+            "homeScore": 16,
+            "winnerTeamId": "23",
+            "winnerTeamName": "Pittsburgh Steelers",
+            "tied": false
+          }
+        ]
+      }
+    },
+    {
+      "gameId": "401873149",
+      "season": 2026,
+      "seasonType": 2,
+      "week": 16,
+      "name": "Cleveland Browns at Baltimore Ravens",
+      "shortName": "CLE @ BAL",
+      "date": "2026-12-27T18:00:00.000Z",
+      "startTime": 1798394400000,
+      "state": "pre",
+      "completed": false,
+      "status": "12/27 - 1:00 PM EST",
+      "period": 0,
+      "clock": "0:00",
+      "neutralSite": false,
+      "conferenceCompetition": false,
+      "attendance": 0,
+      "venue": {
+        "name": "M&T Bank Stadium",
+        "city": "Baltimore",
+        "state": "MD",
+        "indoor": false,
+        "grass": false
+      },
+      "broadcasts": [
+        "CBS"
+      ],
+      "away": {
+        "teamId": "5",
+        "teamName": "Cleveland Browns",
+        "shortName": "Browns",
+        "abbreviation": "CLE",
+        "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/cle.png",
+        "color": "472a08",
+        "alternateColor": "ff3c00",
+        "isHome": false,
+        "score": "0",
+        "winner": false,
+        "record": "8-6"
+      },
+      "home": {
+        "teamId": "33",
+        "teamName": "Baltimore Ravens",
+        "shortName": "Ravens",
+        "abbreviation": "BAL",
+        "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/bal.png",
+        "color": "29126f",
+        "alternateColor": "000000",
+        "isHome": true,
+        "score": "0",
+        "winner": false,
+        "record": "4-9-1"
+      },
+      "headToHead": {
+        "found": true,
+        "meetingCount": 11,
+        "lastMeeting": {
+          "gameId": "401872997",
+          "date": "2026-10-18T17:00:00.000Z",
+          "startTime": 1792342800000,
+          "season": 2026,
+          "seasonType": 2,
+          "week": 6,
+          "status": "Final",
+          "away": {
+            "teamId": "33",
+            "teamName": "Baltimore Ravens",
+            "shortName": "Ravens",
+            "abbreviation": "BAL",
+            "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/bal.png",
+            "score": 10
+          },
+          "home": {
+            "teamId": "5",
+            "teamName": "Cleveland Browns",
+            "shortName": "Browns",
+            "abbreviation": "CLE",
+            "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/cle.png",
+            "score": 13
+          },
+          "winnerTeamId": "5",
+          "winnerTeamName": "Cleveland Browns",
+          "loserTeamId": "33",
+          "loserTeamName": "Baltimore Ravens",
+          "tied": false
+        },
+        "games": [
+          {
+            "gameId": "401872997",
+            "date": "2026-10-18T17:00:00.000Z",
+            "season": 2026,
+            "week": 6,
+            "awayTeamId": "33",
+            "awayTeam": "Baltimore Ravens",
+            "awayAbbreviation": "BAL",
+            "awayLogo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/bal.png",
+            "awayScore": 10,
+            "homeTeamId": "5",
+            "homeTeam": "Cleveland Browns",
+            "homeAbbreviation": "CLE",
+            "homeLogo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/cle.png",
+            "homeScore": 13,
+            "winnerTeamId": "5",
+            "winnerTeamName": "Cleveland Browns",
+            "tied": false
+          }
+        ]
+      }
+    },
+    {
+      "gameId": "401873152",
+      "season": 2026,
+      "seasonType": 2,
+      "week": 16,
+      "name": "Tennessee Titans at Las Vegas Raiders",
+      "shortName": "TEN @ LV",
+      "date": "2026-12-27T21:05:00.000Z",
+      "startTime": 1798405500000,
+      "state": "pre",
+      "completed": false,
+      "status": "12/27 - 4:05 PM EST",
+      "period": 0,
+      "clock": "0:00",
+      "neutralSite": false,
+      "conferenceCompetition": false,
+      "attendance": 0,
+      "venue": {
+        "name": "Allegiant Stadium",
+        "city": "Las Vegas",
+        "state": "NV",
+        "indoor": true,
+        "grass": false
+      },
+      "broadcasts": [
+        "Fox"
+      ],
+      "away": {
+        "teamId": "10",
+        "teamName": "Tennessee Titans",
+        "shortName": "Titans",
+        "abbreviation": "TEN",
+        "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/ten.png",
+        "color": "4495d2",
+        "alternateColor": "001532",
+        "isHome": false,
+        "score": "0",
+        "winner": false,
+        "record": "3-11"
+      },
+      "home": {
+        "teamId": "13",
+        "teamName": "Las Vegas Raiders",
+        "shortName": "Raiders",
+        "abbreviation": "LV",
+        "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/lv.png",
+        "color": "000000",
+        "alternateColor": "a5acaf",
+        "isHome": true,
+        "score": "0",
+        "winner": false,
+        "record": "5-9"
+      },
+      "headToHead": {
+        "found": true,
+        "meetingCount": 2,
+        "lastMeeting": {
+          "gameId": "401772859",
+          "date": "2025-10-12T20:05:00.000Z",
+          "startTime": 1760299500000,
+          "season": 2025,
+          "seasonType": 2,
+          "week": 6,
+          "status": "Final",
+          "away": {
+            "teamId": "10",
+            "teamName": "Tennessee Titans",
+            "shortName": "Titans",
+            "abbreviation": "TEN",
+            "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/ten.png",
+            "score": 10
+          },
+          "home": {
+            "teamId": "13",
+            "teamName": "Las Vegas Raiders",
+            "shortName": "Raiders",
+            "abbreviation": "LV",
+            "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/lv.png",
+            "score": 20
+          },
+          "winnerTeamId": "13",
+          "winnerTeamName": "Las Vegas Raiders",
+          "loserTeamId": "10",
+          "loserTeamName": "Tennessee Titans",
+          "tied": false
+        },
+        "games": [
+          {
+            "gameId": "401772859",
+            "date": "2025-10-12T20:05:00.000Z",
+            "season": 2025,
+            "week": 6,
+            "awayTeamId": "10",
+            "awayTeam": "Tennessee Titans",
+            "awayAbbreviation": "TEN",
+            "awayLogo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/ten.png",
+            "awayScore": 10,
+            "homeTeamId": "13",
+            "homeTeam": "Las Vegas Raiders",
+            "homeAbbreviation": "LV",
+            "homeLogo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/lv.png",
+            "homeScore": 20,
+            "winnerTeamId": "13",
+            "winnerTeamName": "Las Vegas Raiders",
+            "tied": false
+          }
+        ]
+      }
+    },
+    {
+      "gameId": "401873153",
+      "season": 2026,
+      "seasonType": 2,
+      "week": 16,
+      "name": "San Francisco 49ers at Kansas City Chiefs",
+      "shortName": "SF @ KC",
+      "date": "2026-12-27T21:25:00.000Z",
+      "startTime": 1798406700000,
+      "state": "pre",
+      "completed": false,
+      "status": "12/27 - 4:25 PM EST",
       "period": 0,
       "clock": "0:00",
       "neutralSite": false,
@@ -31,21 +1448,20 @@
         "grass": false
       },
       "broadcasts": [
-        "ESPN",
-        "ABC"
+        "CBS"
       ],
       "away": {
-        "teamId": "17",
-        "teamName": "New England Patriots",
-        "shortName": "Patriots",
-        "abbreviation": "NE",
-        "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/ne.png",
-        "color": "002a5c",
-        "alternateColor": "c60c30",
+        "teamId": "25",
+        "teamName": "San Francisco 49ers",
+        "shortName": "49ers",
+        "abbreviation": "SF",
+        "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/sf.png",
+        "color": "aa0000",
+        "alternateColor": "b3995d",
         "isHome": false,
         "score": "0",
         "winner": false,
-        "record": "7-6"
+        "record": "13-1"
       },
       "home": {
         "teamId": "12",
@@ -58,18 +1474,18 @@
         "isHome": true,
         "score": "0",
         "winner": false,
-        "record": "9-4"
+        "record": "9-5"
       },
       "headToHead": {
         "found": true,
-        "meetingCount": 1,
+        "meetingCount": 3,
         "lastMeeting": {
-          "gameId": "401547608",
-          "date": "2023-12-17T18:00:00.000Z",
-          "startTime": 1702836000000,
-          "season": 2023,
+          "gameId": "401671777",
+          "date": "2024-10-20T20:25:00.000Z",
+          "startTime": 1729455900000,
+          "season": 2024,
           "seasonType": 2,
-          "week": 15,
+          "week": 7,
           "status": "Final",
           "away": {
             "teamId": "12",
@@ -77,40 +1493,259 @@
             "shortName": "Chiefs",
             "abbreviation": "KC",
             "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/kc.png",
-            "score": 27
+            "score": 28
           },
           "home": {
-            "teamId": "17",
-            "teamName": "New England Patriots",
-            "shortName": "Patriots",
-            "abbreviation": "NE",
-            "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/ne.png",
-            "score": 17
+            "teamId": "25",
+            "teamName": "San Francisco 49ers",
+            "shortName": "49ers",
+            "abbreviation": "SF",
+            "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/sf.png",
+            "score": 18
           },
           "winnerTeamId": "12",
           "winnerTeamName": "Kansas City Chiefs",
-          "loserTeamId": "17",
-          "loserTeamName": "New England Patriots",
+          "loserTeamId": "25",
+          "loserTeamName": "San Francisco 49ers",
           "tied": false
         },
         "games": [
           {
-            "gameId": "401547608",
-            "date": "2023-12-17T18:00:00.000Z",
-            "season": 2023,
-            "week": 15,
+            "gameId": "401671777",
+            "date": "2024-10-20T20:25:00.000Z",
+            "season": 2024,
+            "week": 7,
             "awayTeamId": "12",
             "awayTeam": "Kansas City Chiefs",
             "awayAbbreviation": "KC",
             "awayLogo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/kc.png",
-            "awayScore": 27,
-            "homeTeamId": "17",
-            "homeTeam": "New England Patriots",
-            "homeAbbreviation": "NE",
-            "homeLogo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/ne.png",
-            "homeScore": 17,
+            "awayScore": 28,
+            "homeTeamId": "25",
+            "homeTeam": "San Francisco 49ers",
+            "homeAbbreviation": "SF",
+            "homeLogo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/sf.png",
+            "homeScore": 18,
             "winnerTeamId": "12",
             "winnerTeamName": "Kansas City Chiefs",
+            "tied": false
+          }
+        ]
+      }
+    },
+    {
+      "gameId": "401873154",
+      "season": 2026,
+      "seasonType": 2,
+      "week": 16,
+      "name": "Jacksonville Jaguars at Dallas Cowboys",
+      "shortName": "JAX @ DAL",
+      "date": "2026-12-28T01:20:00.000Z",
+      "startTime": 1798420800000,
+      "state": "pre",
+      "completed": false,
+      "status": "12/27 - 8:20 PM EST",
+      "period": 0,
+      "clock": "0:00",
+      "neutralSite": false,
+      "conferenceCompetition": false,
+      "attendance": 0,
+      "venue": {
+        "name": "AT&T Stadium",
+        "city": "Arlington",
+        "state": "TX",
+        "indoor": true,
+        "grass": false
+      },
+      "broadcasts": [
+        "NBC"
+      ],
+      "away": {
+        "teamId": "30",
+        "teamName": "Jacksonville Jaguars",
+        "shortName": "Jaguars",
+        "abbreviation": "JAX",
+        "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/jax.png",
+        "color": "007487",
+        "alternateColor": "d7a22a",
+        "isHome": false,
+        "score": "0",
+        "winner": false,
+        "record": "10-4"
+      },
+      "home": {
+        "teamId": "6",
+        "teamName": "Dallas Cowboys",
+        "shortName": "Cowboys",
+        "abbreviation": "DAL",
+        "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/dal.png",
+        "color": "002a5c",
+        "alternateColor": "b0b7bc",
+        "isHome": true,
+        "score": "0",
+        "winner": false,
+        "record": "5-9"
+      },
+      "headToHead": {
+        "found": true,
+        "meetingCount": 1,
+        "lastMeeting": {
+          "gameId": "401437910",
+          "date": "2022-12-18T18:00:00.000Z",
+          "startTime": 1671386400000,
+          "season": 2022,
+          "seasonType": 2,
+          "week": 15,
+          "status": "Final",
+          "away": {
+            "teamId": "6",
+            "teamName": "Dallas Cowboys",
+            "shortName": "Cowboys",
+            "abbreviation": "DAL",
+            "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/dal.png",
+            "score": 34
+          },
+          "home": {
+            "teamId": "30",
+            "teamName": "Jacksonville Jaguars",
+            "shortName": "Jaguars",
+            "abbreviation": "JAX",
+            "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/jax.png",
+            "score": 40
+          },
+          "winnerTeamId": "30",
+          "winnerTeamName": "Jacksonville Jaguars",
+          "loserTeamId": "6",
+          "loserTeamName": "Dallas Cowboys",
+          "tied": false
+        },
+        "games": [
+          {
+            "gameId": "401437910",
+            "date": "2022-12-18T18:00:00.000Z",
+            "season": 2022,
+            "week": 15,
+            "awayTeamId": "6",
+            "awayTeam": "Dallas Cowboys",
+            "awayAbbreviation": "DAL",
+            "awayLogo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/dal.png",
+            "awayScore": 34,
+            "homeTeamId": "30",
+            "homeTeam": "Jacksonville Jaguars",
+            "homeAbbreviation": "JAX",
+            "homeLogo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/jax.png",
+            "homeScore": 40,
+            "winnerTeamId": "30",
+            "winnerTeamName": "Jacksonville Jaguars",
+            "tied": false
+          }
+        ]
+      }
+    },
+    {
+      "gameId": "401873155",
+      "season": 2026,
+      "seasonType": 2,
+      "week": 16,
+      "name": "New York Giants at Detroit Lions",
+      "shortName": "NYG @ DET",
+      "date": "2026-12-29T01:15:00.000Z",
+      "startTime": 1798506900000,
+      "state": "pre",
+      "completed": false,
+      "status": "12/28 - 8:15 PM EST",
+      "period": 0,
+      "clock": "0:00",
+      "neutralSite": false,
+      "conferenceCompetition": false,
+      "attendance": 0,
+      "venue": {
+        "name": "Ford Field",
+        "city": "Detroit",
+        "state": "MI",
+        "indoor": true,
+        "grass": false
+      },
+      "broadcasts": [
+        "ESPN",
+        "ABC"
+      ],
+      "away": {
+        "teamId": "19",
+        "teamName": "New York Giants",
+        "shortName": "Giants",
+        "abbreviation": "NYG",
+        "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/nyg.png",
+        "color": "003c7f",
+        "alternateColor": "c9243f",
+        "isHome": false,
+        "score": "0",
+        "winner": false,
+        "record": "8-5-1"
+      },
+      "home": {
+        "teamId": "8",
+        "teamName": "Detroit Lions",
+        "shortName": "Lions",
+        "abbreviation": "DET",
+        "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/det.png",
+        "color": "0076b6",
+        "alternateColor": "bbbbbb",
+        "isHome": true,
+        "score": "0",
+        "winner": false,
+        "record": "11-3"
+      },
+      "headToHead": {
+        "found": true,
+        "meetingCount": 2,
+        "lastMeeting": {
+          "gameId": "401772888",
+          "date": "2025-11-23T18:00:00.000Z",
+          "startTime": 1763920800000,
+          "season": 2025,
+          "seasonType": 2,
+          "week": 12,
+          "status": "Final",
+          "away": {
+            "teamId": "19",
+            "teamName": "New York Giants",
+            "shortName": "Giants",
+            "abbreviation": "NYG",
+            "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/nyg.png",
+            "score": 27
+          },
+          "home": {
+            "teamId": "8",
+            "teamName": "Detroit Lions",
+            "shortName": "Lions",
+            "abbreviation": "DET",
+            "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/det.png",
+            "score": 34
+          },
+          "winnerTeamId": "8",
+          "winnerTeamName": "Detroit Lions",
+          "loserTeamId": "19",
+          "loserTeamName": "New York Giants",
+          "tied": false
+        },
+        "games": [
+          {
+            "gameId": "401772888",
+            "date": "2025-11-23T18:00:00.000Z",
+            "season": 2025,
+            "week": 12,
+            "awayTeamId": "19",
+            "awayTeam": "New York Giants",
+            "awayAbbreviation": "NYG",
+            "awayLogo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/nyg.png",
+            "awayScore": 27,
+            "homeTeamId": "8",
+            "homeTeam": "Detroit Lions",
+            "homeAbbreviation": "DET",
+            "homeLogo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/det.png",
+            "homeScore": 34,
+            "winnerTeamId": "8",
+            "winnerTeamName": "Detroit Lions",
             "tied": false
           }
         ]
